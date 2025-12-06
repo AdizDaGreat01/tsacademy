@@ -1,0 +1,10 @@
+stages:
+  - test
+
+default:
+  image: alpine:latest
+
+test_job:
+  stage: test
+  script:
+    - echo "No tests configured; pipeline placeholder"
